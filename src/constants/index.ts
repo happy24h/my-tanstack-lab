@@ -5,6 +5,48 @@
  */
 
 // ============================================
+// Site Config — thay đổi khi dùng cho dự án khác
+// ============================================
+export const SITE = {
+  NAME: 'My Blog',
+  NAV_LINKS: [
+    { label: 'Trang chủ', href: '/' },
+    { label: 'Bài viết', href: '/posts' },
+    { label: 'Giới thiệu', href: '/about' },
+    { label: 'Sản phẩm', href: '/products' },
+  ],
+  FOOTER: {
+    SUBSCRIBE: {
+      TITLE: 'Theo dõi',
+      DESCRIPTION: 'Hãy đăng ký để nhận bài viết mới nhất qua email tài khoản của bạn.',
+      BUTTON: 'Đăng ký ngay',
+    },
+    ABOUT: {
+      TITLE: 'Giới thiệu',
+      DESCRIPTION: 'Blog được xây dựng với phương châm "Chia sẻ không giới hạn". Là blog cộng đồng – chia sẻ kiến thức về cuộc sống, sức khỏe, công việc, học tập hoàn toàn miễn phí.',
+    },
+    CONTACT: {
+      TITLE: 'Liên hệ',
+      ADDRESS: 'Xóm 5 Thôn 1, Xã Yên Lãng, TP.Hà Nội',
+      EMAIL: 'vietanhhappy99@gmail.com',
+      FACEBOOK_NAME: 'Việt Anh',
+    },
+    SOCIAL_LINKS: [
+      { label: 'Facebook', href: '#', color: '#1877f2' },
+      { label: 'LinkedIn', href: '#', color: '#0a66c2' },
+      { label: 'YouTube', href: '#', color: '#ff0000' },
+      { label: 'Instagram', href: '#', color: '#e1306c' },
+      { label: 'Telegram', href: '#', color: '#26a5e4' },
+    ],
+    COPYRIGHT: {
+      YEARS: '2022 – 2025',
+      DOMAIN: 'happy24h.click',
+      AUTHOR: 'Việt Anh Blogger',
+    },
+  },
+} as const
+
+// ============================================
 // Phân trang
 // ============================================
 export const PAGINATION = {
