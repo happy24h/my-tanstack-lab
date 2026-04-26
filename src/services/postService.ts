@@ -1,5 +1,6 @@
 import axiosInstance from '../lib/axios'
 import type { ApiResponse, PaginatedData } from '../types/api.types'
+import { API_ENDPOINTS, DEFAULT_QUERY_PARAMS } from '../constants'
 
 export interface Post {
   _id: string
@@ -25,7 +26,7 @@ export const postKeys = {
 export const getPosts = (
   params: GetPostsParams = {},
 ): Promise<ApiResponse<PaginatedData<Post>>> => {
-  return axiosInstance.get('/posts', {
-    params: { current: 1, pageSize: 9, ...params },
+  return axiosInstance.get(API_ENDPOINTS.POSTS, {
+    params: { ...DEFAULT_QUERY_PARAMS.posts, ...params },
   })
 }
